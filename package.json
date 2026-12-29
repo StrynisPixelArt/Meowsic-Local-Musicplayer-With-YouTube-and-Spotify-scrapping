@@ -1,0 +1,60 @@
+{
+  "name": "meowsic",
+  "version": "1.14.1",
+  "description": "Dark pixel-art local music player",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable --x64"
+  },
+  "keywords": [],
+  "author": "Meowsic",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "productName": "Meowsic",
+  "build": {
+    "compression": "normal",
+    "appId": "local.meowsic.desktop",
+    "productName": "Meowsic",
+    "files": [
+      "main.cjs",
+      "preload.cjs",
+      "index.html",
+      "style.css",
+      "app.js",
+      "listening.js",
+      "spectrum.js",
+      "icon.png",
+      "rat.js",
+      "Cheese.png",
+      "rat-spin.gif",
+      "RatCaught.png",
+      "cats.js",
+      "BlackCatIdle.gif",
+      "BlackCatAnimation1.gif",
+      "BlackCatAnimation2.gif",
+      "WhiteCatIdle.gif",
+      "WhiteCatAnimation1.gif",
+      "WhiteCatAnimation2.gif",
+      "banner.png",
+      "tags.js",
+      "art.js"
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "icon": "icon.ico",
+      "signAndEditExecutable": true,
+      "target": "portable",
+      "signExecutable": false
+    },
+    "portable": {
+      "artifactName": "Meowsic-Windows-x64.exe"
+    }
+  }
+}

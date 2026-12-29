@@ -1,0 +1,16 @@
+node_modules/
+release/
+win-unpacked/
+build[0-9]*/
+*.exe
+*.7z
+*.asar
+*.log
+*.pfx
+*.pem
+.env
+.env.*
+.npmrc
+Thumbs.db
+.DS_Store
+test-profile/
